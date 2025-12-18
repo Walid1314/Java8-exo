@@ -1,4 +1,5 @@
 import exoCalculatrice.CalculatriceFrame;
+import exoGroupe.Formulaire;
 
 public class Main {
     public static void main(String[] args) {
@@ -49,7 +50,8 @@ public class Main {
 //
 //        new FormulaireExo1().setVisible(true);
 
-        CalculatriceFrame calculatrice = new CalculatriceFrame();
+//        CalculatriceFrame calculatrice = new CalculatriceFrame();
+        new Formulaire().setVisible(true);
 
     }
 
